@@ -1,0 +1,14 @@
+[
+    {
+        "id": "1",
+        "judul": "Setup Podman di Linux",
+        "isi": "Langkah-langkah mengganti Docker dengan Podman untuk containerization.",
+        "views": 45
+    },
+    {
+        "id": "2",
+        "judul": "Konsep Minimalisme Arsitektur",
+        "isi": "Penerapan clean lines dan whitespace pada UI/UX web.",
+        "views": 112
+    }
+]
